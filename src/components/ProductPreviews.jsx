@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { PhoneCall, MessageSquare, Bell, Check } from 'lucide-react';
+import { PhoneCall, MessageSquare, Bell, Check, Plus } from 'lucide-react';
 import { KIT_TEMPLATES } from '../data/products';
 import { OWNER, currentAge } from '../data/profile';
 
@@ -150,6 +150,54 @@ export function CrownBoardPreview() {
   );
 }
 
+export function CrownLedgerPreview() {
+  const presets = [
+    { id: 'coffee', label: 'Coffee', amount: 240 },
+    { id: 'groceries', label: 'Groceries', amount: 680 },
+    { id: 'metro', label: 'Metro', amount: 180 },
+  ];
+  const [added, setAdded] = useState(['coffee']);
+  const base = 14200;
+  const cap = 25000;
+  const extra = presets.reduce((sum, p) => sum + (added.includes(p.id) ? p.amount : 0), 0);
+  const spent = base + extra;
+  const pct = Math.min(100, Math.round((spent / cap) * 100));
+
+  return (
+    <MiniWindow title="Monthly budget" meta={`${pct}% used`}>
+      <div className="mini-spend" onClick={(e) => e.stopPropagation()}>
+        <div className="mini-spend-top">
+          <strong className="font-mono">₹{spent.toLocaleString('en-IN')}</strong>
+          <span className="font-mono">of ₹{cap.toLocaleString('en-IN')}</span>
+        </div>
+        <div className="mini-spend-bar">
+          <span className="mini-spend-fill" style={{ width: `${pct}%` }} />
+        </div>
+        <div className="mini-spend-chips">
+          {presets.map((p) => {
+            const on = added.includes(p.id);
+            return (
+              <button
+                key={p.id}
+                type="button"
+                className={on ? 'is-on' : ''}
+                aria-pressed={on}
+                onClick={() =>
+                  setAdded((prev) => (on ? prev.filter((x) => x !== p.id) : [...prev, p.id]))
+                }
+              >
+                <Plus size={11} strokeWidth={2} />
+                <span>{p.label}</span>
+                <b className="font-mono">₹{p.amount}</b>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+    </MiniWindow>
+  );
+}
+
 export function ProductPreview({ id }) {
   switch (id) {
     case 'crown-db':
@@ -162,6 +210,8 @@ export function ProductPreview({ id }) {
       return <CrownKitPreview />;
     case 'crown-board':
       return <CrownBoardPreview />;
+    case 'crown-ledger':
+      return <CrownLedgerPreview />;
     default:
       return null;
   }

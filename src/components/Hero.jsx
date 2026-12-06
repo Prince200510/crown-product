@@ -121,11 +121,11 @@ export function Hero() {
           transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
         >
           <RotatingRole />
-          <AnimatedTitle text="Five tools by one developer, from a C++ database to Android apps" />
+          <AnimatedTitle text="Six tools by one developer, from a C++ database to finance & Android apps" />
 
           <p className="hero-subtitle">
             Meet Crown: a database, a phone notification bridge, a nutrition app, a Web3
-            command-line tool and a system design canvas
+            command-line tool, a system design canvas and an expense tracker
           </p>
 
           <div className="hero-cta-row">

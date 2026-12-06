@@ -19,6 +19,10 @@ import {
   Table2,
   CodeXml,
   Lock,
+  Wallet,
+  CalendarRange,
+  Landmark,
+  TrendingUp,
 } from 'lucide-react';
 
 /* Four facts shown under each demo */
@@ -52,5 +56,11 @@ export const FEATURES = {
     { icon: CodeXml, title: 'Live code cards', text: 'Keep code beside the diagram it explains' },
     { icon: Table2, title: 'Tables with formulas', text: 'Work out totals directly on the canvas' },
     { icon: Lock, title: 'Private and synced', text: 'Your boards are private and cloud synced' },
+  ],
+  'crown-ledger': [
+    { icon: Wallet, title: 'Budget caps', text: 'Track daily transactions, burn ratio and monthly budget limits' },
+    { icon: CalendarRange, title: '84-day heatmap', text: 'Inspect daily spend intensity and weekly rhythm across 12 weeks' },
+    { icon: Landmark, title: 'FD & savings vault', text: 'Track bank-wise Fixed Deposits with compounding maturity analysis' },
+    { icon: TrendingUp, title: 'Live cloud sync', text: 'User login protected records synced on Firebase Realtime Database' },
   ],
 };

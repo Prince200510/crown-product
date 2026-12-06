@@ -103,6 +103,27 @@ export const PRODUCTS = [
       'Private and cloud synced',
     ],
   },
+  {
+    id: 'crown-ledger',
+    name: 'CrownLedger',
+    category: 'app',
+    kind: 'Web app',
+    platform: 'Expense & savings tracker',
+    shortTag: 'Expenses, budgets & FD vault',
+    description:
+      'CrownLedger is a personal expense and wealth tracker backed by Firebase Realtime Database. Log daily transactions, set monthly budget caps, inspect an 84-day spending heatmap and cash flow charts, and track bank-wise Fixed Deposits and savings goals.',
+    accent: '#22D3EE',
+    status: 'Website live',
+    liveUrl: 'https://spendp.vercel.app/',
+    ctaLabel: 'Open CrownLedger',
+    stack: ['React', 'Vite', 'Firebase Realtime DB', 'Analytics charts', 'PWA'],
+    highlights: [
+      'Daily transactions, balance tracking and monthly budget caps',
+      '12-week (84-day) spending heatmap, cash flow spline and category mix',
+      'Bank-wise Fixed Deposits (FD) and savings with compounding maturity analysis',
+      'User login protected with live Firebase Realtime Database sync',
+    ],
+  },
 ];
 
 export const KIT_TEMPLATES = [
@@ -136,7 +157,7 @@ export const KIT_COMMANDS = [
 ];
 
 export const SUITE_STATS = [
-  { value: '5', suffix: '', label: 'Products', detail: 'Developer tools, web and Android' },
+  { value: '6', suffix: '', label: 'Products', detail: 'Developer tools, web, finance & Android' },
   { value: '<0.4', suffix: 'ms', label: 'Crown DB local read', detail: 'C++17 engine' },
   { value: '8', suffix: '', label: 'Crown Kit commands', detail: 'From create to deploy' },
   { value: '5', suffix: '', label: 'Crown Kit templates', detail: 'Beginner to advanced' },

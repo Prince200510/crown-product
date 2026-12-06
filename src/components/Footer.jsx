@@ -20,6 +20,7 @@ const LIVE = [
   { href: 'https://crown-sync-beryl.vercel.app/', label: 'Crown Sync' },
   { href: 'https://board0.vercel.app/', label: 'Crown Board' },
   { href: 'https://crown-kit.vercel.app/', label: 'Crown Kit' },
+  { href: 'https://spendp.vercel.app/', label: 'CrownLedger' },
 ];
 
 const SOCIAL = [
@@ -53,7 +54,7 @@ export function Footer() {
             <a href="#top" aria-label="Back to top">
               <CrownLogo size={28} />
             </a>
-            <p>A database, a phone notification bridge, a nutrition app, a Web3 tool and a design canvas by {OWNER.name}</p>
+            <p>A database, a phone notification bridge, a nutrition app, a Web3 tool, a design canvas and an expense tracker by {OWNER.name}</p>
             <ul className="footer-social">
               {SOCIAL.map((s) => (
                 <li key={s.label}>

@@ -5,7 +5,7 @@ import { ProductIcon } from './CrownLogo';
 import { ProductPreview } from './ProductPreviews';
 
 const FILTERS = [
-  { id: 'all', label: 'All 5' },
+  { id: 'all', label: `All ${PRODUCTS.length}` },
   { id: 'dev', label: 'Developer tools' },
   { id: 'app', label: 'Apps' },
 ];
@@ -111,10 +111,7 @@ export function ProductsSection({ onSelectProduct, onTryStudio }) {
             <ProductCard
               key={product.id}
               product={product}
-              wide={
-                filter === 'dev' ||
-                (filter === 'all' && (product.id === 'crown-db' || product.id === 'crown-sync'))
-              }
+              wide={filter === 'dev' || filter === 'app'}
               onSelectProduct={onSelectProduct}
               onTryStudio={onTryStudio}
             />

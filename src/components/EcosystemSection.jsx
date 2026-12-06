@@ -1,14 +1,15 @@
 import React from 'react';
-import { Terminal, Globe, Smartphone, Bell } from 'lucide-react';
+import { Terminal, Globe, Smartphone, Wallet } from 'lucide-react';
 import { CrownLogo, ProductIcon } from './CrownLogo';
 import { PRODUCTS } from '../data/products';
 
 const NODES = [
-  { id: 'crown-db', x: 18, y: 20 },
-  { id: 'crown-sync', x: 82, y: 20 },
-  { id: 'crown-nutritions', x: 18, y: 80 },
-  { id: 'crown-kit', x: 50, y: 88 },
-  { id: 'crown-board', x: 82, y: 80 },
+  { id: 'crown-nutritions', x: 24, y: 16 },
+  { id: 'crown-sync', x: 76, y: 16 },
+  { id: 'crown-db', x: 18, y: 50 },
+  { id: 'crown-ledger', x: 82, y: 50 },
+  { id: 'crown-kit', x: 24, y: 84 },
+  { id: 'crown-board', x: 76, y: 84 },
 ];
 
 export function EcosystemSection({ onSelectProduct }) {
@@ -17,10 +18,10 @@ export function EcosystemSection({ onSelectProduct }) {
       <div className="container">
         <div className="ecosystem-grid">
           <div>
-            <h2 className="section-title">Five tools from one developer</h2>
+            <h2 className="section-title">Six tools from one developer</h2>
             <p className="section-subtitle">
-              Two tools are for writing software, one is for designing it, and two work with your
-              Android phone
+              Two tools are for writing software, one is for designing it, one tracks your
+              expenses and savings, and two work with your Android phone
             </p>
 
             <div className="eco-list">
@@ -47,10 +48,10 @@ export function EcosystemSection({ onSelectProduct }) {
               </div>
               <div className="eco-item">
                 <h4>
-                  <Bell size={16} strokeWidth={1.5} />
-                  Phone to laptop
+                  <Wallet size={16} strokeWidth={1.5} />
+                  Personal finance
                 </h4>
-                <p>Crown Sync brings phone calls and notifications to your laptop</p>
+                <p>CrownLedger tracks daily expenses, 84-day heatmaps and bank-wise FD maturity</p>
               </div>
             </div>
           </div>
@@ -61,7 +62,7 @@ export function EcosystemSection({ onSelectProduct }) {
                 <line
                   key={n.id}
                   x1="50"
-                  y1="48"
+                  y1="50"
                   x2={n.x}
                   y2={n.y}
                   strokeWidth="1"
@@ -73,7 +74,7 @@ export function EcosystemSection({ onSelectProduct }) {
             <div className="hub-core">
               <CrownLogo size={32} showText={false} />
               <span className="hub-core-label">Crown</span>
-              <span className="font-mono hub-core-sub">5 products</span>
+              <span className="font-mono hub-core-sub">{PRODUCTS.length} products</span>
             </div>
 
             {NODES.map((n) => {

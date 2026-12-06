@@ -167,7 +167,7 @@ export function CommandPalette({
                   </span>
                   <div className="cmd-item-text">
                     <span className="cmd-item-title">Watch the demos</span>
-                    <span className="cmd-item-sub">Walkthroughs of all 5 apps</span>
+                    <span className="cmd-item-sub">Walkthroughs of all {PRODUCTS.length} apps</span>
                   </div>
                 </a>
 

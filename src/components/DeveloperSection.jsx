@@ -18,7 +18,7 @@ export function DeveloperSection() {
         <div className="section-header-row">
           <div>
             <h2 className="section-title">Meet the developer</h2>
-            <p className="section-subtitle">The person behind all five Crown products</p>
+            <p className="section-subtitle">The person behind all six Crown products</p>
           </div>
         </div>
 

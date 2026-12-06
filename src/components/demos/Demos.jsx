@@ -4,6 +4,7 @@ import { SyncDemo } from './SyncDemo';
 import { NutritionDemo } from './NutritionDemo';
 import { KitDemo } from './KitDemo';
 import { BoardDemo } from './BoardDemo';
+import { LedgerDemo } from './LedgerDemo';
 import './demos.css';
 
 export function Demos() {
@@ -24,6 +25,7 @@ export function Demos() {
         <NutritionDemo />
         <KitDemo />
         <BoardDemo />
+        <LedgerDemo />
       </div>
     </section>
   );

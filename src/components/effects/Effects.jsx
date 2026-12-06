@@ -94,6 +94,8 @@ export function Aurora() {
       <span className="aurora-blob b1" />
       <span className="aurora-blob b2" />
       <span className="aurora-blob b3" />
+      <span className="aurora-blob b4" />
+      <span className="aurora-blob b5" />
       <canvas ref={canvas} />
     </div>
   );
@@ -172,6 +174,7 @@ const ROLES = [
   'Android nutrition apps',
   'Web3 developer tools',
   'system design canvases',
+  'expense & wealth trackers',
 ];
 
 export function RotatingRole() {
@@ -237,6 +240,7 @@ const TECH = [
   'Binary .tbl storage',
   'Android',
   'Firebase Cloud Messaging',
+  'Firebase Realtime DB',
   'AI nutrition prediction',
   'Hardhat',
   'Ethers.js',

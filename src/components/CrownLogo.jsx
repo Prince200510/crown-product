@@ -1,5 +1,5 @@
 import React, { useId } from 'react';
-import { Database, ArrowLeftRight, Leaf, Code2, Columns3 } from 'lucide-react';
+import { Database, ArrowLeftRight, Leaf, Code2, Columns3, Wallet } from 'lucide-react';
 
 export function CrownMark({ size = 28 }) {
   const gold = useId();
@@ -61,6 +61,7 @@ const PRODUCT_ICONS = {
   'crown-nutritions': Leaf,
   'crown-kit': Code2,
   'crown-board': Columns3,
+  'crown-ledger': Wallet,
 };
 
 export function ProductIcon({ id, size = 36 }) {
